@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Form</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            margin: 15px 30px;
+            font-size: 17px;
+            padding: 8px;
+        }
+        .container{
+            background-color:gainsboro;
+            padding: 5px 20px 15px 20px;
+            border: 1px solid lightgray;
+            border-bottom: 4px;
+        }
+        input[type="text"],
+        input[type="number"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        select,
+        textarea{
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius:5px ;
+            margin: 10px;
+
+        }
+        fieldset{
+           background-color: #fff;
+           border:1px solid #ccc; 
+        }
+        .main-heading{
+            text-align: center;
+
+        }
+        input[type="submit"]{
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            display: inline-block;
+        }
+        input[type="submit"]:hover{
+            background-color: blue ;
+            color:white ;
+
+        }
+
+
+
+
+    </style>
+
+</head>
+<body>
+    <div class="container">
+    <form action="">
+        <h1 class="main-heading">Payment form</h1>
+        
+        <p>Name: <input type="text" name="name"  placeholder="Neha kumari"></p>
+        <fieldset>
+            <legend>
+                Gender
+            </legend>
+            <p>male: <input type="radio" name="gender" id="male" required></p>
+            <p>
+                femail: <input type="radio" name="gender" id="femail" required>
+            </p>
+           
+        </fieldset>
+         <p>
+                Address: <textarea  name="address" id="address" cols="100" rows="5" placeholder="Enter your address" ></textarea>
+            </p>
+            <p>
+                Email: <input type="email" name="email" id="email" placeholder="nehakumaribgs405@gmail.com" required>
+            </p>
+            <p>
+                Pincode: <input type="number" name="Pincode" id="pin"  placeholder="123456">
+            </p>
+            <h1>Payment information</h1>
+            <p> --Select Card type:--
+                <select name="card" id="card_type" required>
+                    <option value="">type of card</option>
+                    <option value="master card">Master card</option>
+                    <option value="visa">Visa</option>
+                    <option value="rupay" >
+                        Rupay
+
+                    </option>
+                </select>
+
+
+            </p>
+
+            </p>
+            <p>
+                Card Number:<input type="number" name="card_num" id="card_num" placeholder="1111-2222-3333-4444" required>
+            </p>
+            <p>
+                Expiration Date: <input type="date" name="exp_date" id="exp_date">
+            </p>
+            <p>
+                CVV: <input type="password" name="cvv" id="cvv"  placeholder="123">
+            </p>
+            <input type="submit" value="pay now">
+
+
+    </form>
+    </div>
+   
+    
+</body>
+</html>
